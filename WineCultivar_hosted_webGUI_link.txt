@@ -1,0 +1,6 @@
+Name: Ishola Jeremiah
+Matric Number: 23CG034085
+Machine Learning Algorithm Used: Random Forest Classifier
+Model Persistence Method: Pickle
+Live URL: https://wine-prediction-project-awa-emmanuel.onrender.com/
+GitHub Repository: https://github.com/IsholaJeremiah/Wine_prediction_Project_Ishola_Jeremiah_23CG034085
